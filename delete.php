@@ -3,7 +3,7 @@
         ?>
         <form method="post" action="<?php echo $_SERVER['PHP_SELF']; ?>">
             แบบฟอร์มลบข้อมูล<p>
-            กรูณากรอกข้อมูลพนักงานที่ต้องการลบ<p>
+            กรูณากรอกข้อมูลพนักงานที่ต้องการลบเลยนะคะ<p>
             รหัสพนักงาน : <input type="text" name="id_val"><p>
             <input type="submit" name="send" value="Submit">
             <input type="reset" name="cancel" value="Reset">
